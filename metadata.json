@@ -1,0 +1,5 @@
+{
+  "name": "BeatSync: Smart Drum Practice",
+  "description": "A professional drum practice system with algorithmic pattern generation, real-time timing analysis, and hardware integration capabilities.",
+  "requestFramePermissions": []
+}
